@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cleberson Flores — Analista de Dados & Engenharia de Dados</title>
-<meta name="description" content="Portfólio de Cleberson Flores — Analista de Dados: engenharia de dados, Power BI, pipelines de Big Data e IA aplicada.">
-<meta property="og:title" content="Cleberson Flores — Analista de Dados">
-<meta property="og:description" content="Do pipeline ao dashboard: engenharia de dados, Power BI e IA aplicada.">
+<title>Cleberson Flores — Engenheiro de Plataformas de Dados e IA</title>
+<meta name="description" content="Portfólio de Cleberson Flores — engenharia de plataformas de dados e IA: performance de consulta, pipelines, aplicações web e agentes de LLM.">
+<meta property="og:title" content="Cleberson Flores — Engenheiro de Plataformas de Dados e IA">
+<meta property="og:description" content="Da origem do dado ao produto: performance de consulta, pipelines e plataformas com IA.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b5fff'/><text y='70' x='50' text-anchor='middle' font-size='58' font-family='Georgia,serif' fill='white'>CF</text></svg>">
 <style>
@@ -130,6 +130,14 @@ h2{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.028em;margin:0 0 8px;font-w
 .fact b{color:var(--ink-3);font-weight:600;min-width:86px;flex-shrink:0}
 @media(max-width:820px){.about{grid-template-columns:1fr}}
 
+/* ---------- certificado ---------- */
+.cert{display:block;margin:0 0 14px;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);background:var(--card);text-decoration:none;transition:border-color .15s}
+.cert:hover{border-color:var(--accent)}
+.cert img{display:block;width:100%;height:auto}
+.cert-cap{display:block;padding:10px 14px;font-size:12.5px;color:var(--ink-3);border-top:1px solid var(--line)}
+.cert:hover .cert-cap{color:var(--accent)}
+
 /* ---------- stack ---------- */
 .stack{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .stack-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
@@ -241,6 +249,7 @@ footer a:hover{color:var(--accent)}
       <a href="#sobre" class="i18n" data-pt="Sobre" data-en="About">Sobre</a>
       <a href="#stack" class="i18n" data-pt="Stack" data-en="Stack">Stack</a>
       <a href="#projetos" class="i18n" data-pt="Projetos" data-en="Projects">Projetos</a>
+      <a href="#competicoes" class="i18n" data-pt="Competições" data-en="Competitions">Competições</a>
       <a href="#trajetoria" class="i18n" data-pt="Trajetória" data-en="Experience">Trajetória</a>
       <a href="#formacao" class="i18n" data-pt="Formação" data-en="Credentials">Formação</a>
       <a href="#contato" class="i18n" data-pt="Contato" data-en="Contact">Contato</a>
@@ -259,12 +268,11 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow"><span class="dot"></span><span class="i18n" data-pt="Disponível para novas oportunidades" data-en="Open to new opportunities">Disponível para novas oportunidades</span></div>
         <h1>Cleberson Flores</h1>
-        <p class="role i18n" data-pt="Analista de Dados · Engenharia de Dados &amp; IA Aplicada" data-en="Data Analyst · Data Engineering &amp; Applied AI">Analista de Dados · Engenharia de Dados &amp; IA Aplicada</p>
+        <p class="role i18n" data-pt="Engenheiro de Plataformas de Dados e IA" data-en="Data &amp; AI Platform Engineer">Engenheiro de Plataformas de Dados e IA</p>
         <p class="lede i18n"
-           data-pt="Conduzo o ciclo completo de projetos de dados — da ingestão em cloud até o dashboard que a diretoria abre toda segunda-feira. <strong>Python, SQL, Power BI e IA aplicada</strong>, com foco em transformar dado disperso em decisão."
-           data-en="I own the full lifecycle of data projects — from cloud ingestion to the dashboard leadership opens every Monday morning. <strong>Python, SQL, Power BI and applied AI</strong>, focused on turning scattered data into decisions.">
+           data-pt="Construo a plataforma inteira: a consulta que lê a origem, o pipeline que a sustenta e a aplicação que entrega o resultado. <strong>SQL no plano de execução, Python, Node e agentes de LLM</strong> — com a documentação técnica que impede o time de refazer o mesmo diagnóstico."
+           data-en="I build the whole platform: the query that reads the source, the pipeline that holds it up and the application that delivers the result. <strong>Execution-plan-level SQL, Python, Node and LLM agents</strong> — plus the technical documentation that stops the team from redoing the same diagnosis.">
         </p>
         <div class="cta">
           <a class="btn primary" href="#projetos"><span class="i18n" data-pt="Ver projetos" data-en="See projects">Ver projetos</span></a>
@@ -283,9 +291,9 @@ footer a:hover{color:var(--accent)}
 
 <div class="wrap">
   <div class="metrics rv">
-    <div class="metric"><b class="i18n" data-pt="46,5M" data-en="46.5M">46,5M</b><span class="i18n" data-pt="linhas processadas em pipeline Parquet" data-en="rows processed in a Parquet pipeline">linhas processadas em pipeline Parquet</span></div>
-    <div class="metric"><b>50+</b><span class="i18n" data-pt="páginas de dashboard entregues" data-en="dashboard pages delivered">páginas de dashboard entregues</span></div>
-    <div class="metric"><b class="i18n" data-pt="26.459" data-en="26,459">26.459</b><span class="i18n" data-pt="processos sob gestão analítica" data-en="cases under analytical management">processos sob gestão analítica</span></div>
+    <div class="metric"><b class="i18n" data-pt="3 min &rarr; 4 s" data-en="3 min &rarr; 4 s">3 min &rarr; 4 s</b><span class="i18n" data-pt="na consulta mais pesada, após reescrita" data-en="on the heaviest query, after a rewrite">na consulta mais pesada, após reescrita</span></div>
+    <div class="metric"><b class="i18n" data-pt="Top 1%" data-en="Top 1%">Top 1%</b><span class="i18n" data-pt="70º de 7.139 times · Gemma 4 Developer Agent (Kaggle)" data-en="70th of 7,139 teams · Gemma 4 Developer Agent (Kaggle)">70º de 7.139 times · Gemma 4 Developer Agent (Kaggle)</span></div>
+    <div class="metric"><b class="i18n" data-pt="Dezenas de M" data-en="Tens of M">Dezenas de M</b><span class="i18n" data-pt="de linhas em pipeline Parquet" data-en="rows in a Parquet pipeline">de linhas em pipeline Parquet</span></div>
     <div class="metric"><b>27</b><span class="i18n" data-pt="tribunais monitorados em tempo real" data-en="courts monitored in real time">tribunais monitorados em tempo real</span></div>
   </div>
 </div>
@@ -295,27 +303,29 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <div class="sec-head rv">
       <p class="sec-kicker i18n" data-pt="Sobre" data-en="About">Sobre</p>
-      <h2 class="i18n" data-pt="Quem lê o número antes de modelar a métrica" data-en="Someone who reads the number before modeling the metric">Quem lê o número antes de modelar a métrica</h2>
+      <h2 class="i18n" data-pt="Quem desce até o plano de execução antes de culpar o servidor" data-en="Someone who reads the execution plan before blaming the server">Quem desce até o plano de execução antes de culpar o servidor</h2>
     </div>
     <div class="about rv">
       <div>
         <p class="i18n"
-           data-pt="Sou Analista de Dados na <strong>Oliveira &amp; Antunes Advogados Associados</strong>, onde construí do zero a estrutura analítica de três setores — Negocial, Jurídico e Controladoria. Na prática isso significou desenhar o modelo, montar o pipeline, escrever o DAX e sentar com o gestor até a página responder a pergunta que ele realmente tinha."
-           data-en="I'm a Data Analyst at <strong>Oliveira &amp; Antunes Advogados Associados</strong>, where I built the analytics foundation of three departments from scratch — Negotiations, Legal and Controllership. In practice that meant designing the model, building the pipeline, writing the DAX, and sitting with the manager until the page answered the question he actually had."></p>
+           data-pt="Trabalho no ponto em que o dado encontra o produto. Começo pela origem — o plano que o otimizador escolheu, o índice que ele ignorou, a coluna que mente — e termino na aplicação que alguém abre para decidir."
+           data-en="I work where data meets product. I start at the source — the plan the optimizer chose, the index it ignored, the column that lies — and finish at the application someone opens to make a decision."></p>
+        <p class="i18n"
+           data-pt="Hoje atuo em <strong>desenvolvimento</strong>: automações, agentes de IA e plataformas web que substituem relatórios e painéis por produto. Venho de análise e engenharia de dados, e é de lá que vem o que mais me interessa — entender por que a mesma consulta roda em segundos num motor e em minutos em outro, e o que no modelo está escondendo isso."
+           data-en="Today I work in <strong>development</strong>: automations, AI agents and web platforms that replace reports and dashboards with product. I come from data analysis and engineering, and that is where my main interest comes from — understanding why the same query runs in seconds on one engine and minutes on another, and what in the model is hiding it."></p>
+        <p class="i18n"
+           data-pt="Quando resolvo um problema desses, o trabalho só termina quando vira <strong>documentação técnica</strong>: o padrão escrito que impede o time inteiro de refazer o mesmo diagnóstico."
+           data-en="When I solve a problem like that, the work is only finished once it becomes <strong>technical documentation</strong>: the written standard that stops the whole team from redoing the same diagnosis."></p>
         <p class="i18n"
            data-pt="Antes disso passei cinco anos à frente de um negócio próprio nos Estados Unidos, da precificação ao atendimento. Aprendi a ler margem, custo e conversão antes de aprender a modelá-los — e isso mudou o tipo de pergunta que faço quando alguém me entrega um dataset."
            data-en="Before that I spent five years running my own business in the United States, from pricing to customer service. I learned to read margin, cost and conversion before I learned to model them — and that changed the kind of question I ask when someone hands me a dataset."></p>
-        <p class="i18n"
-           data-pt="Hoje meu interesse está na fronteira entre <strong>engenharia de dados e IA aplicada</strong>: pipelines que aguentam volume, modelos que ninguém precisa refazer em seis meses, e agentes de LLM resolvendo o trabalho repetitivo que antes exigia gente."
-           data-en="My interest today sits at the border between <strong>data engineering and applied AI</strong>: pipelines that hold up under volume, models nobody has to rebuild in six months, and LLM agents handling the repetitive work that used to need people."></p>
       </div>
       <div class="aside-card">
         <h3 class="i18n" data-pt="Resumo" data-en="At a glance">Resumo</h3>
         <div class="fact"><b class="i18n" data-pt="Local" data-en="Based in">Local</b><span class="i18n" data-pt="Blumenau, SC — Brasil" data-en="Blumenau, SC — Brazil">Blumenau, SC — Brasil</span></div>
         <div class="fact"><b class="i18n" data-pt="Idiomas" data-en="Languages">Idiomas</b><span class="i18n" data-pt="Português nativo · Inglês profissional pleno · Espanhol básico" data-en="Native Portuguese · Full professional English · Basic Spanish">Português nativo · Inglês profissional pleno · Espanhol básico</span></div>
         <div class="fact"><b class="i18n" data-pt="Formação" data-en="Education">Formação</b><span class="i18n" data-pt="Ciência da Computação (FAM) — em andamento" data-en="BSc Computer Science (FAM) — in progress">Ciência da Computação (FAM) — em andamento</span></div>
-        <div class="fact"><b class="i18n" data-pt="Estudando" data-en="Learning">Estudando</b><span>Analytics Engineering · Airflow · LangGraph · AWS SAA</span></div>
-        <div class="fact"><b class="i18n" data-pt="Busco" data-en="Looking for">Busco</b><span class="i18n" data-pt="Dados &amp; Analytics Engineering — presencial, híbrido ou remoto" data-en="Data &amp; Analytics Engineering — on-site, hybrid or remote">Dados &amp; Analytics Engineering — presencial, híbrido ou remoto</span></div>
+        <div class="fact"><b class="i18n" data-pt="Estudando" data-en="Learning">Estudando</b><span>Agentes de LLM · Arquitetura Medallion · Airflow · AWS SAA</span></div>
       </div>
     </div>
   </div>
@@ -342,7 +352,7 @@ footer a:hover{color:var(--accent)}
         <div class="tags">
           <span class="tag i18n" data-pt="Arquitetura Medallion" data-en="Medallion architecture">Arquitetura Medallion</span>
           <span class="tag i18n" data-pt="ETL/ELT em blocos" data-en="Chunked ETL/ELT">ETL/ELT em blocos</span>
-          <span class="tag">Parquet / Arrow</span><span class="tag">Big Data (46M+)</span>
+          <span class="tag">Parquet / Arrow</span><span class="tag i18n" data-pt="Big Data (dezenas de milhões de linhas)" data-en="Big data (tens of millions of rows)">Big Data (dezenas de milhões de linhas)</span>
           <span class="tag i18n" data-pt="Integração de APIs REST" data-en="REST API integration">Integração de APIs REST</span>
           <span class="tag i18n" data-pt="Modelagem dimensional" data-en="Dimensional modeling">Modelagem dimensional</span>
         </div>
@@ -367,7 +377,28 @@ footer a:hover{color:var(--accent)}
         <div class="tags">
           <span class="tag i18n" data-pt="Agentes autônomos" data-en="Autonomous agents">Agentes autônomos</span>
           <span class="tag">RAG</span><span class="tag">Fine-tuning</span><span class="tag">Claude · OpenAI · Gemini</span>
-          <span class="tag">Ollama (LLaMA 3)</span><span class="tag">MCP</span>
+          <span class="tag">Ollama (LLaMA 3)</span><span class="tag">MCP</span><span class="tag i18n" data-pt="Servidores MCP próprios" data-en="Custom MCP servers">Servidores MCP próprios</span>
+        </div>
+      </div>
+      <div class="stack-card">
+        <h3 class="i18n" data-pt="Plataformas &amp; Backend" data-en="Platforms &amp; Backend">Plataformas &amp; Backend</h3>
+        <div class="tags">
+          <span class="tag">Node.js</span><span class="tag">Fastify</span><span class="tag">FastAPI</span>
+          <span class="tag i18n" data-pt="HTML/CSS/JS sem build" data-en="Build-less HTML/CSS/JS">HTML/CSS/JS sem build</span>
+          <span class="tag">Playwright</span>
+          <span class="tag i18n" data-pt="Agendamento e jobs" data-en="Scheduling &amp; jobs">Agendamento e jobs</span>
+          <span class="tag i18n" data-pt="Geração de PDF" data-en="PDF generation">Geração de PDF</span>
+        </div>
+      </div>
+      <div class="stack-card">
+        <h3 class="i18n" data-pt="Performance de dados" data-en="Data performance">Performance de dados</h3>
+        <div class="tags">
+          <span class="tag i18n" data-pt="EXPLAIN e plano de execução" data-en="EXPLAIN &amp; execution plans">EXPLAIN e plano de execução</span>
+          <span class="tag i18n" data-pt="Índices compostos" data-en="Composite indexes">Índices compostos</span>
+          <span class="tag i18n" data-pt="Hints de junção" data-en="Join hints">Hints de junção</span>
+          <span class="tag i18n" data-pt="Materialização e CTE" data-en="Materialization &amp; CTEs">Materialização e CTE</span>
+          <span class="tag">Collation</span>
+          <span class="tag i18n" data-pt="Migração entre motores" data-en="Cross-engine migration">Migração entre motores</span>
         </div>
       </div>
       <div class="stack-card">
@@ -394,16 +425,114 @@ footer a:hover{color:var(--accent)}
 
     <div class="projects rv">
 
+      <!-- NOVO A -->
+      <details class="proj">
+        <summary>
+          <div>
+            <p class="proj-title i18n" data-pt="Migração entre Motores de Banco e Reescrita de Consultas" data-en="Cross-Engine Database Migration and Query Rewrite">Migração entre Motores de Banco e Reescrita de Consultas</p>
+            <p class="proj-line i18n"
+               data-pt="Migração de bases de produção entre motores de arquiteturas diferentes. Cinco causas distintas de falha e lentidão diagnosticadas, quinze modelos reescritos e o padrão técnico documentado para o time."
+               data-en="Production databases migrated across engines with different architectures. Five distinct causes of failure and slowness diagnosed, fifteen models rewritten, and the technical standard documented for the team."></p>
+            <div class="tags">
+              <span class="tag">MySQL 8</span><span class="tag">MariaDB</span><span class="tag">SQL</span><span class="tag">EXPLAIN</span>
+              <span class="tag i18n" data-pt="Plano de execução" data-en="Execution plan">Plano de execução</span>
+              <span class="tag i18n" data-pt="Documentação técnica" data-en="Technical documentation">Documentação técnica</span>
+            </div>
+          </div>
+          <div class="proj-meta"><span class="chip year">2026</span><span class="caret">&#9662;</span></div>
+        </summary>
+        <div class="proj-body">
+          <div class="case">
+            <div>
+              <h4 class="i18n" data-pt="O problema" data-en="The problem">O problema</h4>
+              <p class="i18n"
+                 data-pt="Bases de produção saíram de MariaDB local para MySQL 8 em nuvem gerenciada. A troca entre motores não é transparente: comportamento do otimizador, variáveis de sessão e collation mudam, e consultas que rodavam em segundos passam a estourar o tempo de atualização. O erro que chegava ao usuário era &ldquo;credencial inválida&rdquo; — que não tinha nada a ver com credencial."
+                 data-en="Production databases moved from a local MariaDB to MySQL 8 on managed cloud. A cross-engine move is not transparent: optimizer behaviour, session variables and collation all change, and queries that ran in seconds start blowing past the refresh window. The error reaching the user was &ldquo;invalid credentials&rdquo; — which had nothing to do with credentials."></p>
+            </div>
+            <div>
+              <h4 class="i18n" data-pt="O diagnóstico" data-en="The diagnosis">O diagnóstico</h4>
+              <p class="i18n"
+                 data-pt="Cinco causas distintas, nenhuma visível pela mensagem de erro: variáveis de sessão exclusivas do MariaDB que derrubam a consulta na primeira linha; subconsultas agrupadas sobre tabelas de dezenas de milhões de linhas, que o MariaDB resolve de forma lateral e o MySQL 8 agrupa inteiras antes do join; plano partindo do índice de menor seletividade em vez do universo já filtrado; CTE com função de janela numerando a tabela toda por falta de recorte; e mistura de collation em concatenação entre colunas <code>latin1</code> e literais <code>utf8mb4</code>."
+                 data-en="Five distinct causes, none of them visible from the error message: MariaDB-only session variables that kill the query on its first line; grouped subqueries over tables with tens of millions of rows, which MariaDB resolves laterally and MySQL 8 groups in full before the join; a plan starting from the least selective index instead of the already filtered universe; a window-function CTE numbering the entire table for lack of a cutoff; and mixed collation in concatenation between <code>latin1</code> columns and <code>utf8mb4</code> literals."></p>
+            </div>
+            <div class="full">
+              <h4 class="i18n" data-pt="Decisões técnicas" data-en="Technical decisions">Decisões técnicas</h4>
+              <ul>
+                <li class="i18n" data-pt="<strong>Universo primeiro, evento depois.</strong> Filtrar o conjunto de registros do relatório antes de buscar qualquer evento auxiliar, em vez de agrupar a tabela inteira e só então cruzar." data-en="<strong>Universe first, events second.</strong> Filter the report's record set before fetching any auxiliary event, instead of grouping the whole table and only then joining."></li>
+                <li class="i18n" data-pt="<strong>Lista de valores como tabela de junção.</strong> Trocar o <code>IN</code> por um conjunto unido por igualdade, para que o índice composto fosse usado em vez de uma varredura por evento." data-en="<strong>Value lists as join tables.</strong> Replace <code>IN</code> with a set joined by equality, so the composite index is used instead of an event-wide scan."></li>
+                <li class="i18n" data-pt="<strong>Ordem de leitura fixada à mão.</strong> <code>STRAIGHT_JOIN</code> e <code>NO_MERGE</code> onde o otimizador errava sozinho — com <code>FORCE INDEX</code> indisponível, por se tratar de views sobre as tabelas originais." data-en="<strong>Read order pinned by hand.</strong> <code>STRAIGHT_JOIN</code> and <code>NO_MERGE</code> where the optimizer got it wrong on its own — with <code>FORCE INDEX</code> unavailable, since these were views over the underlying tables."></li>
+                <li class="i18n" data-pt="<strong>Tempo limite reduzido de propósito.</strong> Acima de um minuto, a consulta está errada, não lenta. Baixar o limite transforma um problema silencioso de desempenho em falha visível." data-en="<strong>Timeout deliberately lowered.</strong> Past one minute, a query is wrong, not slow. Lowering the limit turns a silent performance problem into a visible failure."></li>
+              </ul>
+            </div>
+            <div class="full result">
+              <h4 class="i18n" data-pt="Resultado" data-en="Outcome">Resultado</h4>
+              <p class="i18n"
+                 data-pt="A consulta mais pesada caiu de quase três minutos para menos de quatro segundos, com os resultados conferidos contra a versão anterior antes de publicar. Quinze modelos reescritos — e, no fim, a documentação técnica do padrão de escrita para o novo motor, para o time não repetir o diagnóstico a cada modelo."
+                 data-en="The heaviest query dropped from almost three minutes to under four seconds, with results checked against the previous version before publishing. Fifteen models rewritten — and, at the end, the technical documentation of the query-writing standard for the new engine, so the team would not repeat the diagnosis model by model."></p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- NOVO B -->
+      <details class="proj">
+        <summary>
+          <div>
+            <p class="proj-title i18n" data-pt="Substituição de Relatórios de BI por Aplicação Web" data-en="Replacing BI Reports with a Web Application">Substituição de Relatórios de BI por Aplicação Web</p>
+            <p class="proj-line i18n"
+               data-pt="Uma rotina de relatórios que dependia de arquivos de BI quase idênticos e de edição manual a cada ciclo virou aplicação web que lê o banco, congela o fechamento, gera o PDF e envia sozinha."
+               data-en="A reporting routine that relied on near-identical BI files and manual editing every cycle became a web application that reads the database, freezes the closing, generates the PDF and sends it on its own."></p>
+            <div class="tags">
+              <span class="tag">Node.js</span><span class="tag">Fastify</span><span class="tag">SQL</span><span class="tag">Playwright</span>
+              <span class="tag i18n" data-pt="Agendamento" data-en="Scheduling">Agendamento</span>
+              <span class="tag i18n" data-pt="Geração de PDF" data-en="PDF generation">Geração de PDF</span>
+            </div>
+          </div>
+          <div class="proj-meta"><span class="chip year">2026&ndash;27</span><span class="caret">&#9662;</span></div>
+        </summary>
+        <div class="proj-body">
+          <div class="case">
+            <div>
+              <h4 class="i18n" data-pt="O problema" data-en="The problem">O problema</h4>
+              <p class="i18n"
+                 data-pt="O relatório periódico saía de arquivos de BI quase idênticos entre si, com páginas apagadas à mão a cada ciclo e dezenas de PDFs exportados um a um. O custo não era de licença: era o trabalho manual recorrente e a chance de um relatório sair diferente do anterior sem ninguém perceber."
+                 data-en="The recurring report came out of near-identical BI files, with pages deleted by hand every cycle and dozens of PDFs exported one by one. The cost was not licensing: it was the recurring manual work and the chance of a report coming out different from the last one with nobody noticing."></p>
+            </div>
+            <div>
+              <h4 class="i18n" data-pt="A arquitetura" data-en="The architecture">A arquitetura</h4>
+              <p class="i18n"
+                 data-pt="Aplicação web em Node com Fastify, front sem build, lendo o banco por consultas em transação somente leitura. Cada fechamento é congelado em JSON e a tela apenas desenha. O PDF sai da própria tela, impressa por navegador headless, e o agendamento é configurado por quem opera — com calendário de dias úteis e prévia dos próximos disparos."
+                 data-en="A web application in Node with Fastify, build-less front end, reading the database through queries inside a read-only transaction. Each closing is frozen as JSON and the screen only draws it. The PDF comes from that same screen, printed by a headless browser, and scheduling is configured by whoever operates it — with a business-day calendar and a preview of upcoming sends."></p>
+            </div>
+            <div class="full">
+              <h4 class="i18n" data-pt="Decisões técnicas" data-en="Technical decisions">Decisões técnicas</h4>
+              <ul>
+                <li class="i18n" data-pt="<strong>Fechamento congelado em vez de consulta ao vivo.</strong> Um relatório já publicado não pode mudar depois. O período fechado vira arquivo; a tela é só apresentação." data-en="<strong>Frozen closing instead of a live query.</strong> A published report must not change afterwards. The closed period becomes a file; the screen is presentation only."></li>
+                <li class="i18n" data-pt="<strong>Verificação automática antes do disparo</strong>, que bloqueia o envio quando a origem apresenta inconsistência — o relatório não sai para esconder um problema de dado." data-en="<strong>Automatic verification before sending</strong>, blocking the dispatch when the source is inconsistent — the report does not go out to paper over a data problem."></li>
+                <li class="i18n" data-pt="<strong>Movimento contado pela data do próprio evento</strong>, e não pela data de atualização. É a diferença que desloca silenciosamente todo indicador de período." data-en="<strong>Movement counted by each event's own date</strong>, not by the refresh date. That is the difference that silently shifts every period indicator."></li>
+                <li class="i18n" data-pt="<strong>Somente leitura, de verdade.</strong> Transação em modo leitura e recusa de qualquer comando que não seja <code>SELECT</code> — a aplicação não tem como escrever na origem nem por engano." data-en="<strong>Read-only, for real.</strong> A read-only transaction and refusal of any statement that is not a <code>SELECT</code> — the application cannot write to the source, not even by mistake."></li>
+              </ul>
+            </div>
+            <div class="full result">
+              <h4 class="i18n" data-pt="Resultado" data-en="Outcome">Resultado</h4>
+              <p class="i18n"
+                 data-pt="Antes da virada, comparei indicador por indicador a saída da aplicação com a do processo anterior — quase duas mil comparações — e documentei cada divergência com a sua causa. Boa parte delas expôs definições frágeis que o formato antigo não deixava ver: recorte de período, filtro herdado, data de referência trocada. A substituição acabou servindo também como auditoria do que existia."
+                 data-en="Before the switch, I compared the application's output against the previous process indicator by indicator — almost two thousand comparisons — and documented each divergence with its cause. Many of them exposed fragile definitions the old format could not show: period cutoffs, inherited filters, the wrong reference date. The replacement ended up serving as an audit of what was already there."></p>
+            </div>
+          </div>
+        </div>
+      </details>
+
       <!-- 1 -->
       <details class="proj">
         <summary>
           <div>
-            <p class="proj-title i18n" data-pt="Agente de Negociação Inteligente" data-en="Intelligent Negotiation Agent">Agente de Negociação Inteligente</p>
+            <p class="proj-title i18n" data-pt="Agente Autônomo de Negociação em WhatsApp" data-en="Autonomous Negotiation Agent on WhatsApp">Agente Autônomo de Negociação em WhatsApp</p>
             <p class="proj-line i18n"
-               data-pt="Solução ponta a ponta que automatiza a jornada de negociação jurídica pelo WhatsApp com agentes autônomos de IA — da consulta do processo à emissão do boleto."
-               data-en="End-to-end solution automating the legal negotiation journey over WhatsApp with autonomous AI agents — from case lookup to invoice issuance."></p>
+               data-pt="Solução ponta a ponta que automatiza uma jornada de negociação pelo WhatsApp com agentes autônomos de IA — da consulta no sistema de origem à emissão do documento de pagamento."
+               data-en="End-to-end solution automating a negotiation journey over WhatsApp with autonomous AI agents — from the source-system lookup to issuing the payment document."></p>
             <div class="tags">
-              <span class="tag">WhatsApp Business API (Meta)</span><span class="tag">Python</span><span class="tag i18n" data-pt="Agentes LLM" data-en="LLM agents">Agentes LLM</span><span class="tag i18n" data-pt="Integração CPJ" data-en="CPJ integration">Integração CPJ</span>
+              <span class="tag">WhatsApp Business API (Meta)</span><span class="tag">Python</span><span class="tag i18n" data-pt="Agentes LLM" data-en="LLM agents">Agentes LLM</span><span class="tag i18n" data-pt="Integração com sistema de origem" data-en="Source-system integration">Integração com sistema de origem</span>
             </div>
           </div>
           <div class="proj-meta">
@@ -416,14 +545,14 @@ footer a:hover{color:var(--accent)}
             <div>
               <h4 class="i18n" data-pt="O problema" data-en="The problem">O problema</h4>
               <p class="i18n"
-                 data-pt="A negociação de dívidas dependia integralmente de atendimento humano: cada proposta exigia um operador consultando o sistema de gestão, calculando cenários e emitindo boleto manualmente. Escalar o volume significava contratar."
-                 data-en="Debt negotiation depended entirely on human agents: every proposal required an operator querying the case system, calculating scenarios and issuing invoices by hand. Scaling volume meant hiring."></p>
+                 data-pt="A negociação dependia integralmente de atendimento humano: cada proposta exigia um operador consultando o sistema de origem, calculando cenários e emitindo o documento de pagamento manualmente. Escalar o volume significava contratar."
+                 data-en="Negotiation depended entirely on human agents: every proposal required an operator querying the source system, calculating scenarios and issuing the payment document by hand. Scaling volume meant hiring."></p>
             </div>
             <div>
               <h4 class="i18n" data-pt="A arquitetura" data-en="The architecture">A arquitetura</h4>
               <p class="i18n"
-                 data-pt="Camada de mensageria sobre a API Oficial da Meta, orquestração de agentes autônomos de LLM com ferramentas expostas e integração direta ao sistema de gestão (CPJ) para leitura de processo, simulação de proposta e emissão de boleto."
-                 data-en="A messaging layer on Meta's Official API, orchestration of autonomous LLM agents with exposed tools, and direct integration with the case management system (CPJ) for case lookup, settlement simulation and invoice issuance."></p>
+                 data-pt="Camada de mensageria sobre a API Oficial da Meta, orquestração de agentes autônomos de LLM com ferramentas expostas e integração direta ao sistema de origem para leitura do registro, simulação de proposta e emissão do documento de pagamento."
+                 data-en="A messaging layer on Meta's Official API, orchestration of autonomous LLM agents with exposed tools, and direct integration with the source system for record lookup, settlement simulation and payment-document issuance."></p>
             </div>
             <div class="full">
               <h4 class="i18n" data-pt="Decisões técnicas" data-en="Technical decisions">Decisões técnicas</h4>
@@ -436,8 +565,8 @@ footer a:hover{color:var(--accent)}
             <div class="full result">
               <h4 class="i18n" data-pt="Resultado" data-en="Outcome">Resultado</h4>
               <p class="i18n"
-                 data-pt="Testado, validado e aprovado para produção. Em implantação nos setores operacionais para escalar o atendimento sem aumento de quadro."
-                 data-en="Tested, validated and approved for production. Currently rolling out across operational teams to scale service without increasing headcount."></p>
+                 data-pt="Testado, validado e aprovado para produção, para escalar o atendimento sem aumento de quadro."
+                 data-en="Tested, validated and approved for production, to scale service without increasing headcount."></p>
             </div>
           </div>
         </div>
@@ -494,10 +623,10 @@ footer a:hover{color:var(--accent)}
       <details class="proj">
         <summary>
           <div>
-            <p class="proj-title i18n" data-pt="Painel Gerencial da Controladoria" data-en="Controllership Executive Dashboard">Painel Gerencial da Controladoria</p>
+            <p class="proj-title i18n" data-pt="Modelo Híbrido para Base de Alto Volume" data-en="Hybrid Model for a High-Volume Database">Modelo Híbrido para Base de Alto Volume</p>
             <p class="proj-line i18n"
-               data-pt="Tabelas de 46,5 milhões de linhas (30 GB) inviabilizavam qualquer consulta. Um pipeline Python/Parquet e um modelo híbrido transformaram minutos de espera em segundos."
-               data-en="46.5 million row tables (30 GB) made any query unfeasible. A Python/Parquet pipeline and a hybrid model turned minutes of waiting into seconds."></p>
+               data-pt="Tabelas na casa de dezenas de milhões de linhas inviabilizavam qualquer consulta. Um pipeline Python/Parquet e um modelo híbrido transformaram minutos de espera em segundos."
+               data-en="Tables with tens of millions of rows made any query unfeasible. A Python/Parquet pipeline and a hybrid model turned minutes of waiting into seconds."></p>
             <div class="tags">
               <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query (M)</span><span class="tag">Python</span><span class="tag">pandas / pyarrow</span><span class="tag">Parquet</span><span class="tag">SQL</span>
             </div>
@@ -509,14 +638,14 @@ footer a:hover{color:var(--accent)}
             <div>
               <h4 class="i18n" data-pt="O problema" data-en="The problem">O problema</h4>
               <p class="i18n"
-                 data-pt="A Controladoria não tinha BI. As tabelas financeiras somavam 46,5 milhões de linhas e 30 GB em MariaDB/MySQL — qualquer extração direta travava o banco ou estourava o tempo de atualização do Power BI Service."
-                 data-en="Controllership had no BI at all. The financial tables held 46.5 million rows and 30 GB in MariaDB/MySQL — any direct extraction either locked the database or blew past the Power BI Service refresh window."></p>
+                 data-pt="A área não tinha BI. As tabelas financeiras estavam na casa de dezenas de milhões de linhas em MariaDB/MySQL — qualquer extração direta travava o banco ou estourava o tempo de atualização do Power BI Service."
+                 data-en="The team had no BI at all. The financial tables ran into tens of millions of rows in MariaDB/MySQL — any direct extraction either locked the database or blew past the Power BI Service refresh window."></p>
             </div>
             <div>
               <h4 class="i18n" data-pt="A arquitetura" data-en="The architecture">A arquitetura</h4>
               <p class="i18n"
-                 data-pt="Modelo híbrido: camada ao vivo em MySQL para o período corrente + histórico congelado em arquivos Parquet no SharePoint. Sobre os dois, um star schema Kimball em modo Import e medidas DAX que decidem a fonte conforme o período filtrado."
-                 data-en="Hybrid model: a live MySQL layer for the current period plus frozen history in Parquet files on SharePoint. On top of both, a Kimball star schema in Import mode and DAX measures that pick the source according to the filtered period."></p>
+                 data-pt="Modelo híbrido: camada ao vivo em MySQL para o período corrente + histórico congelado em arquivos Parquet. Sobre os dois, um star schema Kimball em modo Import e medidas DAX que decidem a fonte conforme o período filtrado."
+                 data-en="Hybrid model: a live MySQL layer for the current period plus frozen history in Parquet files. On top of both, a Kimball star schema in Import mode and DAX measures that pick the source according to the filtered period."></p>
             </div>
             <div class="full">
               <h4 class="i18n" data-pt="Decisões técnicas" data-en="Technical decisions">Decisões técnicas</h4>
@@ -529,8 +658,8 @@ footer a:hover{color:var(--accent)}
             <div class="full result">
               <h4 class="i18n" data-pt="Resultado" data-en="Outcome">Resultado</h4>
               <p class="i18n"
-                 data-pt="Primeiro BI do setor entregue do zero: 9 páginas executivas, 96+ medidas DAX e fim da dependência de extrações manuais."
-                 data-en="The department's first BI delivered from scratch: 9 executive pages, 96+ DAX measures and the end of manual extractions."></p>
+                 data-pt="Primeiro BI da área entregue do zero: 9 páginas executivas, 96+ medidas DAX e fim da dependência de extrações manuais."
+                 data-en="The team's first BI delivered from scratch: 9 executive pages, 96+ DAX measures and the end of manual extractions."></p>
             </div>
           </div>
         </div>
@@ -555,8 +684,8 @@ footer a:hover{color:var(--accent)}
             <div>
               <h4 class="i18n" data-pt="O problema" data-en="The problem">O problema</h4>
               <p class="i18n"
-                 data-pt="Prazos processuais dependem de sistemas judiciais que caem sem aviso. Sem registro próprio da queda, o escritório fica refém do que o tribunal reconhece depois — e perde o direito à prorrogação de prazo."
-                 data-en="Court deadlines depend on judicial systems that go down without warning. With no independent record of the outage, the firm is left with whatever the court acknowledges afterwards — and loses the right to a deadline extension."></p>
+                 data-pt="Prazos processuais dependem de sistemas judiciais que caem sem aviso. Sem registro próprio da queda, quem depende do prazo fica refém do que o tribunal reconhece depois — e perde o direito à prorrogação."
+                 data-en="Court deadlines depend on judicial systems that go down without warning. With no independent record of the outage, whoever depends on the deadline is left with whatever the court acknowledges afterwards — and loses the right to an extension."></p>
             </div>
             <div>
               <h4 class="i18n" data-pt="A arquitetura" data-en="The architecture">A arquitetura</h4>
@@ -576,7 +705,7 @@ footer a:hover{color:var(--accent)}
               <h4 class="i18n" data-pt="Resultado" data-en="Outcome">Resultado</h4>
               <p class="i18n"
                  data-pt="27 tribunais sob monitoramento contínuo, com evidência própria de indisponibilidade disponível no momento em que o prazo é questionado."
-                 data-en="27 courts under continuous monitoring, with the firm's own outage evidence available the moment a deadline is challenged."></p>
+                 data-en="27 courts under continuous monitoring, with independent outage evidence available the moment a deadline is challenged."></p>
             </div>
           </div>
         </div>
@@ -586,10 +715,10 @@ footer a:hover{color:var(--accent)}
       <details class="proj">
         <summary>
           <div>
-            <p class="proj-title i18n" data-pt="Suíte de BI do Departamento Jurídico" data-en="Legal Department BI Suite">Suíte de BI do Departamento Jurídico</p>
+            <p class="proj-title i18n" data-pt="Suíte de BI Multissetorial sobre uma Base Comum" data-en="Multi-Team BI Suite over a Shared Base">Suíte de BI Multissetorial sobre uma Base Comum</p>
             <p class="proj-line i18n"
-               data-pt="35 páginas de dashboard em 2 meses, atendendo simultaneamente os setores Negocial e Jurídico sobre uma carteira ativa de 26.459 processos."
-               data-en="35 dashboard pages in 2 months, serving the Negotiations and Legal teams at once over an active portfolio of 26,459 cases."></p>
+               data-pt="35 páginas de dashboard em 2 meses, atendendo ao mesmo tempo duas áreas que faziam perguntas diferentes sobre a mesma carteira."
+               data-en="35 dashboard pages in 2 months, serving two teams asking different questions about the same portfolio at the same time."></p>
             <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">SQL</span><span class="tag i18n" data-pt="Modelagem" data-en="Data modeling">Modelagem</span></div>
           </div>
           <div class="proj-meta"><span class="chip year">2026</span><span class="caret">▾</span></div>
@@ -599,28 +728,28 @@ footer a:hover{color:var(--accent)}
             <div>
               <h4 class="i18n" data-pt="O problema" data-en="The problem">O problema</h4>
               <p class="i18n"
-                 data-pt="Dois setores com perguntas diferentes sobre a mesma carteira: o Negocial mede conversão de acordo e contato inicial; o Jurídico mede contencioso e resolução judicial. Cada um vivia de planilha própria, sem número comum."
-                 data-en="Two departments asking different questions about the same portfolio: Negotiations measures settlement conversion and first contact; Legal measures litigation and court resolution. Each ran on its own spreadsheet, with no shared number."></p>
+                 data-pt="Duas áreas com perguntas diferentes sobre a mesma base: uma mede conversão e contato inicial; a outra mede o desfecho formal. Cada uma vivia de planilha própria, sem número comum."
+                 data-en="Two teams asking different questions about the same base: one measures conversion and first contact; the other measures the formal outcome. Each ran on its own spreadsheet, with no shared number."></p>
             </div>
             <div>
               <h4 class="i18n" data-pt="A arquitetura" data-en="The architecture">A arquitetura</h4>
               <p class="i18n"
-                 data-pt="Um modelo único sobre as bases operacionais, com dimensões compartilhadas (processo, carteira, período, responsável) e camadas de medidas específicas por setor, evitando duplicar a lógica de negócio."
-                 data-en="A single model over the operational databases, with shared dimensions (case, portfolio, period, owner) and department-specific measure layers, avoiding duplicated business logic."></p>
+                 data-pt="Um modelo único sobre as bases operacionais, com dimensões compartilhadas (registro, carteira, período, responsável) e camadas de medidas específicas por área, evitando duplicar a lógica de negócio."
+                 data-en="A single model over the operational databases, with shared dimensions (record, portfolio, period, owner) and team-specific measure layers, avoiding duplicated business logic."></p>
             </div>
             <div class="full">
               <h4 class="i18n" data-pt="Decisões técnicas" data-en="Technical decisions">Decisões técnicas</h4>
               <ul>
-                <li class="i18n" data-pt="Definição conjunta dos critérios com as duas áreas antes da primeira medida — número divergente entre setores é problema de definição, não de DAX." data-en="Criteria defined jointly with both teams before the first measure — numbers that disagree between departments are a definition problem, not a DAX one."></li>
-                <li class="i18n" data-pt="Automatização de métricas de produtividade, citações, publicações e fluxo financeiro, eliminando consolidação manual." data-en="Automated productivity, summons, publication and financial-flow metrics, eliminating manual consolidation."></li>
+                <li class="i18n" data-pt="Definição conjunta dos critérios com as duas áreas antes da primeira medida — número divergente entre áreas é problema de definição, não de DAX." data-en="Criteria defined jointly with both teams before the first measure — numbers that disagree between teams are a definition problem, not a DAX one."></li>
+                <li class="i18n" data-pt="Automatização de métricas de produtividade, prazos, publicações e fluxo financeiro, eliminando consolidação manual." data-en="Automated productivity, deadline, publication and financial-flow metrics, eliminating manual consolidation."></li>
                 <li class="i18n" data-pt="Páginas de ajuda embutidas no painel, para o usuário entender o que cada gráfico responde sem depender do analista." data-en="Help pages built into the report so users understand what each chart answers without depending on the analyst."></li>
               </ul>
             </div>
             <div class="full result">
               <h4 class="i18n" data-pt="Resultado" data-en="Outcome">Resultado</h4>
               <p class="i18n"
-                 data-pt="Ecossistema de 35 páginas entregue em 2 meses, com os dois setores decidindo sobre a mesma base numérica."
-                 data-en="A 35-page ecosystem delivered in 2 months, with both departments deciding on the same numerical basis."></p>
+                 data-pt="Ecossistema de 35 páginas entregue em 2 meses, com as duas áreas decidindo sobre a mesma base numérica."
+                 data-en="A 35-page ecosystem delivered in 2 months, with both teams deciding on the same numerical basis."></p>
             </div>
           </div>
         </div>
@@ -654,7 +783,7 @@ footer a:hover{color:var(--accent)}
             </div>
             <div class="full result">
               <h4 class="i18n" data-pt="Resultado" data-en="Outcome">Resultado</h4>
-              <p class="i18n" data-pt="Triagem preventiva de templates, protegendo a operação de atendimento contra bloqueio do número." data-en="Preventive template screening, protecting the service operation from having the number blocked."></p>
+              <p class="i18n" data-pt="Triagem preventiva de templates, protegendo a operação de atendimento contra bloqueio do número corporativo." data-en="Preventive template screening, protecting the service operation from having its corporate number blocked."></p>
             </div>
           </div>
         </div>
@@ -664,10 +793,10 @@ footer a:hover{color:var(--accent)}
       <details class="proj">
         <summary>
           <div>
-            <p class="proj-title i18n" data-pt="RPA de Localização de Devedores" data-en="Debtor Location RPA">RPA de Localização de Devedores</p>
+            <p class="proj-title i18n" data-pt="RPA de Geolocalização e Roteirização de Campo" data-en="Field Geolocation &amp; Dispatch RPA">RPA de Geolocalização e Roteirização de Campo</p>
             <p class="proj-line i18n"
-               data-pt="Automação que localiza geograficamente o devedor e aciona o localizador mais próximo para retomada do veículo, reduzindo o tempo entre a informação e a ação em campo."
-               data-en="Automation that geographically locates the debtor and dispatches the nearest field agent for vehicle repossession, cutting the time between information and action in the field."></p>
+               data-pt="Automação que localiza geograficamente o endereço-alvo e aciona o agente de campo mais próximo, reduzindo o tempo entre a informação e a ação em campo."
+               data-en="Automation that geographically locates the target address and dispatches the nearest field agent, cutting the time between information and action in the field."></p>
             <div class="tags"><span class="tag">RPA</span><span class="tag">Google Maps</span><span class="tag">ThinkData</span><span class="tag i18n" data-pt="Automação" data-en="Automation">Automação</span></div>
           </div>
           <div class="proj-meta"><span class="chip year">2026</span><span class="caret">▾</span></div>
@@ -677,23 +806,70 @@ footer a:hover{color:var(--accent)}
             <div>
               <h4 class="i18n" data-pt="O problema" data-en="The problem">O problema</h4>
               <p class="i18n"
-                 data-pt="A escolha do localizador a acionar era manual e dependia de consulta caso a caso — tempo perdido justamente na etapa em que o endereço ainda é válido."
+                 data-pt="A escolha do agente a acionar era manual e dependia de consulta caso a caso — tempo perdido justamente na etapa em que o endereço ainda é válido."
                  data-en="Choosing which field agent to dispatch was manual and required a case-by-case lookup — time lost exactly at the stage where the address is still valid."></p>
             </div>
             <div>
               <h4 class="i18n" data-pt="A solução" data-en="The solution">A solução</h4>
               <p class="i18n"
-                 data-pt="Cruzamento de bases de endereço com geolocalização para calcular proximidade e disparar automaticamente o acionamento ao localizador mais próximo."
+                 data-pt="Cruzamento de bases de endereço com geolocalização para calcular proximidade e disparar automaticamente o acionamento ao agente mais próximo."
                  data-en="Cross-referencing address data with geolocation to compute proximity and automatically dispatch the nearest field agent."></p>
             </div>
             <div class="full result">
               <h4 class="i18n" data-pt="Resultado" data-en="Outcome">Resultado</h4>
-              <p class="i18n" data-pt="Redução do tempo de acionamento e aumento da janela útil de retomada." data-en="Reduced dispatch time and a wider useful window for repossession."></p>
+              <p class="i18n" data-pt="Redução do tempo de acionamento e aumento da janela útil de atuação em campo." data-en="Reduced dispatch time and a wider useful window for field action."></p>
             </div>
           </div>
         </div>
       </details>
 
+    </div>
+  </div>
+</section>
+
+<!-- COMPETIÇÕES -->
+<section id="competicoes">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="sec-kicker i18n" data-pt="Fora do trabalho" data-en="Outside work">Fora do trabalho</p>
+      <h2 class="i18n" data-pt="Competições e estudo contínuo" data-en="Competitions and continuous study">Competições e estudo contínuo</h2>
+      <p class="sec-sub i18n"
+         data-pt="Onde eu testo o que ainda não está em produção. Hoje, quase tudo em desenvolvimento com LLMs."
+         data-en="Where I test what is not in production yet. Right now, almost all of it is LLM development.">Onde eu testo o que ainda não está em produção.</p>
+    </div>
+    <div class="about rv">
+      <div>
+        <p class="i18n"
+           data-pt="<strong>Google — The Gemma 4 Developer Agent (Kaggle, dezembro de 2026): medalha de prata, 70º lugar entre 7.139 times.</strong>"
+           data-en="<strong>Google — The Gemma 4 Developer Agent (Kaggle, December 2026): silver medal, 70th place out of 7,139 teams.</strong>"></p>
+        <p class="i18n"
+           data-pt="A tarefa era construir um agente autônomo que corrige issues reais de repositórios Python, no estilo SWE-bench, usando apenas o <strong>gemma-4-31b-it quantizado</strong>. A submissão é declarativa — configuração do agente, prompt, ferramentas e orçamento em Google ADK — e a nota é a porcentagem de tarefas cujos testes escondidos passam, em cerca de 120 repositórios privados, dentro de um limite total de 12 horas. Sem GPU própria e com uma submissão por dia."
+           data-en="The task was to build an autonomous agent that fixes real issues in Python repositories, SWE-bench style, using only the <strong>quantized gemma-4-31b-it</strong>. Submissions are declarative — agent config, prompt, tools and budget in Google ADK — and the score is the share of tasks whose hidden tests pass, across roughly 120 private repositories, inside a 12-hour total budget. No GPU of my own, and one submission per day."></p>
+        <p class="i18n"
+           data-pt="As decisões que mais pesaram foram de engenharia, não de prompt: um agente único como <strong>linha de base medida</strong>, antes de qualquer arquitetura multiagente; LoRA descartado, porque no vLLM da avaliação o adaptador carrega mas vem zerado; busca por embedding fora do conjunto de ferramentas, por devolver vizinhança ruim; e orçamento calibrado em 4 minutos e 40 chamadas de ferramenta por tarefa, para as 120 caberem nas 12 horas — estourar o limite não é nota baixa, é submissão inválida."
+           data-en="The decisions that mattered were engineering ones, not prompt ones: a single agent as a <strong>measured baseline</strong> before any multi-agent architecture; LoRA dropped, because in the evaluation vLLM the adapter loads but comes back zeroed; embedding search left out of the toolset for returning poor neighbourhoods; and a budget calibrated at 4 minutes and 40 tool calls per task, so all 120 fit inside the 12 hours — blowing the limit is not a low score, it is an invalid submission."></p>
+        <p class="i18n"
+           data-pt="Para comparar versões sem gastar o slot do dia, montei uma avaliação local sobre uma amostra fixa com semente, restrita às tarefas que o ambiente realmente consegue avaliar: <strong>71 das 129 públicas</strong>, verificadas aplicando a correção oficial e rodando os testes. Medir o agente numa tarefa que nem a correção oficial resolve mede o ambiente, não o agente."
+           data-en="To compare versions without burning the daily slot, I built a local evaluation over a fixed seeded sample, restricted to the tasks the environment can actually evaluate: <strong>71 of the 129 public ones</strong>, verified by applying the official patch and running the tests. Measuring an agent on a task where even the official patch fails measures the environment, not the agent."></p>
+        <div class="tags">
+          <span class="tag">Google ADK</span><span class="tag">Gemma 4</span><span class="tag">SWE-bench</span><span class="tag">vLLM</span>
+          <span class="tag i18n" data-pt="Quantização" data-en="Quantization">Quantização</span>
+          <span class="tag i18n" data-pt="Avaliação de agentes" data-en="Agent evaluation">Avaliação de agentes</span>
+        </div>
+      </div>
+      <div>
+      <a class="cert" href="https://www.kaggle.com/certification/competitions/clebersonflores/gemma-4-developer-agent" target="_blank" rel="noopener">
+        <img src="assets/kaggle-gemma4-silver.png" alt="Kaggle Certificate of Achievement — Cleberson Flores, Competition Silver Medalist, Google - The Gemma 4 Developer Agent Competition" loading="lazy">
+        <span class="cert-cap i18n" data-pt="Verificar no Kaggle &rarr;" data-en="Verify on Kaggle &rarr;">Verificar no Kaggle &rarr;</span>
+      </a>
+      <div class="aside-card">
+        <h3 class="i18n" data-pt="Estudo contínuo" data-en="Continuous study">Estudo contínuo</h3>
+        <div class="fact"><b class="i18n" data-pt="Agentes" data-en="Agents">Agentes</b><span class="i18n" data-pt="Google ADK e LangGraph · agente único contra multiagente · ferramentas, turnos e orçamento" data-en="Google ADK and LangGraph · single agent vs. multi-agent · tools, turns and budget">Google ADK e LangGraph · agente único contra multiagente · ferramentas, turnos e orçamento</span></div>
+        <div class="fact"><b class="i18n" data-pt="Avaliação" data-en="Evaluation">Avaliação</b><span class="i18n" data-pt="Harness estilo SWE-bench · quais tarefas são de fato avaliáveis · métricas de dificuldade · comparar versão contra versão" data-en="SWE-bench-style harness · which tasks are actually evaluable · difficulty metrics · comparing version against version">Harness estilo SWE-bench · quais tarefas são de fato avaliáveis · métricas de dificuldade · comparar versão contra versão</span></div>
+        <div class="fact"><b class="i18n" data-pt="Modelos" data-en="Models">Modelos</b><span class="i18n" data-pt="Gemma e LLaMA locais · quantização · LoRA e os limites de servir adaptador em vLLM" data-en="Local Gemma and LLaMA · quantization · LoRA and the limits of serving adapters on vLLM">Gemma e LLaMA locais · quantização · LoRA e os limites de servir adaptador em vLLM</span></div>
+        <div class="fact"><b>MCP</b><span class="i18n" data-pt="Servidores MCP próprios ligando o modelo ao banco e ao modelo tabular, dentro do fluxo de desenvolvimento" data-en="Custom MCP servers connecting the model to the database and the tabular model, inside the development workflow">Servidores MCP próprios ligando o modelo ao banco e ao modelo tabular, dentro do fluxo de desenvolvimento</span></div>
+      </div>
+      </div>
     </div>
   </div>
 </section>
@@ -707,12 +883,20 @@ footer a:hover{color:var(--accent)}
     </div>
     <div class="timeline rv">
       <div class="tl-item">
-        <div class="tl-when i18n" data-pt="Mar 2026 — Presente" data-en="Mar 2026 — Present">Mar 2026 — Presente</div>
-        <div class="tl-what i18n" data-pt="Analista de Dados" data-en="Data Analyst">Analista de Dados</div>
-        <p class="tl-where">Oliveira &amp; Antunes Advogados Associados — Blumenau, SC</p>
+        <div class="tl-when i18n" data-pt="Dez 2026 — Presente" data-en="Dec 2026 — Present">Dez 2026 — Presente</div>
+        <div class="tl-what i18n" data-pt="Desenvolvimento — Plataformas de Dados e IA" data-en="Development — Data &amp; AI Platforms">Desenvolvimento — Plataformas de Dados e IA</div>
+        <p class="tl-where">Oliveira Ritzmann Advogados — Blumenau, SC</p>
         <p class="desc i18n"
-           data-pt="Estrutura pipelines e modelos analíticos que sustentam as decisões operacionais e financeiras do escritório. Entregou mais de 50 páginas de dashboards nos setores Negocial, Jurídico e Controladoria, unificando fontes dispersas em soluções únicas, e conduz as iniciativas de automação e IA aplicada — classificação de mensagens, RPA de geolocalização e agente de negociação com LLM. Aplica boas práticas de LGPD no tratamento de dados sensíveis."
-           data-en="Builds the pipelines and analytical models behind the firm's operational and financial decisions. Delivered 50+ dashboard pages across the Negotiations, Legal and Controllership departments, consolidating scattered sources into unified solutions, and leads the automation and applied-AI initiatives — message classification, geolocation RPA and an LLM negotiation agent. Applies LGPD best practices when handling sensitive data."></p>
+           data-pt="Conduz projetos de desenvolvimento e de IA: automações, agentes autônomos e aplicações web que substituem relatórios e painéis por produto. Responsável pelo desempenho das consultas que alimentam essas aplicações, da leitura da origem ao plano de execução, e pela documentação técnica que padroniza a escrita para o time."
+           data-en="Leads development and AI projects: automations, autonomous agents and web applications that replace reports and dashboards with product. Owns the performance of the queries feeding those applications, from reading the source to the execution plan, and the technical documentation that standardises how the team writes them."></p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-when i18n" data-pt="Mar 2026 — Dez 2026" data-en="Mar 2026 — Dec 2026">Mar 2026 — Dez 2026</div>
+        <div class="tl-what i18n" data-pt="Analista de Dados" data-en="Data Analyst">Analista de Dados</div>
+        <p class="tl-where">Oliveira Ritzmann Advogados — Blumenau, SC</p>
+        <p class="desc i18n"
+           data-pt="Estruturou pipelines e modelos analíticos do zero para três áreas, entregando mais de 50 páginas de dashboards e unificando fontes dispersas em modelos únicos. Conduziu a migração de bases de produção entre motores de banco, com diagnóstico de desempenho e reescrita das consultas. Aplica boas práticas de LGPD no tratamento de dados sensíveis."
+           data-en="Built pipelines and analytical models from scratch for three teams, delivering 50+ dashboard pages and consolidating scattered sources into single models. Led the migration of production databases across engines, with performance diagnosis and query rewriting. Applies LGPD best practices when handling sensitive data."></p>
       </div>
       <div class="tl-item">
         <div class="tl-when i18n" data-pt="Jan 2020 — Mai 2025" data-en="Jan 2020 — May 2025">Jan 2020 — Mai 2025</div>
